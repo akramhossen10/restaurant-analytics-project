@@ -1,0 +1,6 @@
+CREATE TABLE orders(order_id TEXT PRIMARY KEY,order_datetime TIMESTAMP,customer_id TEXT,table_number INT,party_size INT,sales_channel TEXT,payment_method TEXT,staff_id TEXT,booking_type TEXT,discount_rate NUMERIC,simulation_flag TEXT,order_date DATE,order_month INT,month_name TEXT,seasonality_period TEXT);
+CREATE TABLE order_details(order_detail_id TEXT PRIMARY KEY,order_id TEXT,item_id TEXT,quantity INT,simulation_flag TEXT,menu_price_eur NUMERIC,estimated_unit_food_cost_eur NUMERIC,discount_rate NUMERIC,gross_line_revenue_eur NUMERIC,discount_eur NUMERIC,net_line_revenue_eur NUMERIC,estimated_food_cost_eur NUMERIC,estimated_gross_profit_eur NUMERIC);
+CREATE TABLE menu(item_id TEXT PRIMARY KEY,item_name TEXT,category TEXT,menu_price_eur NUMERIC,source_status TEXT,price_type TEXT,estimated_unit_food_cost_eur NUMERIC,cost_status TEXT);
+CREATE TABLE customers(customer_id TEXT PRIMARY KEY,customer_segment TEXT,first_visit_date DATE,data_note TEXT);
+CREATE TABLE reservations(reservation_id TEXT PRIMARY KEY,reservation_datetime TIMESTAMP,customer_id TEXT,party_size INT,reservation_status TEXT,booking_source TEXT,simulation_flag TEXT);
+CREATE TABLE feedback(feedback_id TEXT PRIMARY KEY,order_id TEXT,rating INT,feedback_topic TEXT,feedback_comment TEXT,simulation_flag TEXT);
