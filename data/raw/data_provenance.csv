@@ -1,0 +1,10 @@
+Field,Description
+Project,Restaurant Analytics Project — End-to-End Business Intelligence
+Reporting period,2025-01-01 to 2025-12-31
+Orders,"15,000 simulated orders"
+Order lines,"47,178 simulated order lines"
+Data provenance,All transactions and operational records are synthetic; menu names/prices are selected public-menu references.
+Seasonality,April–July intentionally modeled as lower-sales months; January–March and September–December modeled as higher-sales periods; August is recovery.
+Revenue definition,Net line revenue after simulated discounts; excludes VAT and service charge.
+Profit definition,"Estimated gross profit = net sales minus estimated food cost; excludes payroll, rent, utilities, taxes and other overhead."
+Use,Educational portfolio project only; not actual company performance.
